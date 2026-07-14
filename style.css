@@ -1,0 +1,1722 @@
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Navbar */
+
+.custom-navbar{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: transparent;
+    padding: 20px 0;
+}
+
+/* Logo */
+
+.navbar-brand{
+    color:white !important;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.navbar-brand i{
+    color:#ffc107;
+    font-size:30px;
+    margin-right:8px;
+}
+
+/* Navigation */
+
+.nav-link{
+    color:white !important;
+    font-size:18px;
+    font-weight:500;
+    margin-left:20px;
+    transition:0.3s;
+}
+
+.nav-link:hover{
+    color:#ffc107 !important;
+}
+
+.nav-link.active{
+    color:#ffc107 !important;
+}
+
+/* Mobile Menu */
+
+.navbar-toggler{
+    border:none;
+}
+
+.navbar-toggler:focus{
+    box-shadow:none;
+}
+
+.navbar-toggler-icon{
+    filter: brightness(0) invert(1);
+}
+
+/* ===========================
+   Google Font & Reset
+=========================== */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+/* ===========================
+   Navbar
+=========================== */
+
+.custom-navbar{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: transparent;
+    padding: 20px 0;
+}
+
+.navbar-brand{
+    color: #fff !important;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.navbar-brand i{
+    color: #ffc107;
+    margin-right: 8px;
+}
+
+.nav-link{
+    color: #fff !important;
+    margin-left: 25px;
+    font-size: 17px;
+    font-weight: 500;
+    transition: .3s;
+}
+
+.nav-link:hover,
+.nav-link.active{
+    color: #ffc107 !important;
+}
+
+.navbar-toggler{
+    border: none;
+}
+
+.navbar-toggler:focus{
+    box-shadow: none;
+}
+
+.navbar-toggler-icon{
+    filter: brightness(0) invert(1);
+}
+
+/* ===========================
+   Hero Section
+=========================== */
+
+.hero{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.hero-image{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.8s ease-in-out;
+}
+
+.overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,.45);
+}
+
+/* Hero Text */
+
+.hero-content{
+    position: absolute;
+    top: 50%;
+    left: 8%;
+    transform: translateY(-50%);
+    color: white;
+    z-index: 5;
+    max-width: 550px;
+}
+
+.hero-content h1{
+    font-size: 65px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero-content p{
+    font-size: 18px;
+    line-height: 30px;
+    margin-bottom: 30px;
+}
+
+.hero-content .btn{
+    padding: 12px 35px;
+    border-radius: 30px;
+}
+/* ===========================
+   Thumbnail Row
+=========================== */
+
+.thumbnail-row{
+
+    position:absolute;
+
+    bottom:40px;
+
+    right:60px;
+
+    display:flex;
+
+    gap:18px;
+
+    z-index:10;
+
+}
+
+.thumb{
+
+    width:130px;
+
+    height:180px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:20px;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+}
+
+.thumb img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+}
+
+.thumb h5{
+
+    position:absolute;
+
+    left:15px;
+
+    bottom:12px;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    text-shadow:0 0 8px black;
+
+}
+.thumb.active{
+
+    transform:translateY(-20px);
+
+    border:4px solid #ffc107;
+
+    box-shadow:0 12px 25px rgba(0,0,0,.45);
+
+    scale:1.08;
+
+}
+
+.thumb span{
+
+    position:absolute;
+
+    bottom:12px;
+
+    left:12px;
+
+    color:white;
+
+    font-weight:600;
+
+    font-size:16px;
+
+    text-shadow:0 0 8px black;
+
+}
+
+.thumb:hover{
+
+    transform:translateY(-10px);
+
+}
+/* ===========================
+   Responsive
+=========================== */
+
+
+
+@media(max-width:992px){
+
+.hero-content h1{
+
+font-size:45px;
+
+}
+
+.thumbnail-row{
+
+right:20px;
+
+gap:10px;
+
+}
+
+.thumb{
+
+width:95px;
+
+height:130px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero-content{
+
+left:20px;
+
+right:20px;
+
+max-width:100%;
+
+}
+
+.hero-content h1{
+
+font-size:34px;
+
+}
+
+.hero-content p{
+
+font-size:15px;
+
+}
+
+.thumbnail-row{
+
+left:20px;
+
+right:20px;
+
+overflow-x:auto;
+
+}
+
+.thumb{
+
+min-width:90px;
+
+height:120px;
+
+}
+
+}
+/* ===========================
+   Destination Section
+=========================== */
+
+#destinations{
+    padding: 100px 0;
+    background: #f8f9fa;
+}
+
+#destinations h2{
+    font-size: 45px;
+    font-weight: 700;
+    color: #222;
+}
+
+#destinations p{
+    color: #666;
+    font-size: 17px;
+}
+
+/* ===========================
+   Destination Card
+=========================== */
+
+.destination-card{
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: all 0.4s ease;
+    background: #fff;
+}
+
+.destination-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+/* Card Image */
+
+.destination-card img{
+    height: 250px;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.destination-card:hover img{
+    transform: scale(1.08);
+}
+
+/* Card Body */
+
+.destination-card .card-body{
+    padding: 25px;
+}
+
+.destination-card h4{
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.destination-card p{
+    color: #666;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
+
+/* Explore Button */
+
+.destination-card .btn{
+    border-radius: 30px;
+    padding: 10px 25px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.destination-card .btn:hover{
+    transform: scale(1.05);
+}
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:768px){
+
+#destinations h2{
+    font-size: 34px;
+}
+
+.destination-card img{
+    height: 220px;
+}
+
+.destination-card{
+    margin-bottom: 20px;
+}
+
+}
+/* ================= About Section ================= */
+
+.about{
+
+    padding:100px 0;
+
+    background:#fff;
+
+}
+
+.about h5{
+
+    letter-spacing:2px;
+
+}
+
+.about h2{
+
+    font-size:45px;
+
+    margin-bottom:20px;
+
+}
+
+.about p{
+
+    color:#666;
+
+    line-height:30px;
+
+    font-size:17px;
+
+    margin-bottom:15px;
+
+}
+
+.about img{
+
+    width:90%;
+
+    transition:.5s;
+
+}
+
+.about img:hover{
+
+    transform:scale(1.03);
+
+}
+@media(max-width:768px){
+
+.about{
+
+text-align:center;
+
+}
+
+.about h2{
+
+font-size:34px;
+
+}
+
+.about img{
+
+margin-top:30px;
+
+width:100%;
+
+}
+
+}
+/*==============================
+        FOOTER
+===============================*/
+
+.footer{
+
+    padding:80px 0 30px;
+
+    border-top:1px solid #ddd;
+
+}
+
+.footer-logo{
+
+    font-size:30px;
+
+    font-weight:700;
+
+    color:#222;
+
+    margin-bottom:20px;
+
+}
+
+.footer-logo i{
+
+    color:#ffc107;
+
+}
+
+.footer-text{
+
+    color:#666;
+
+    line-height:28px;
+
+    margin-bottom:20px;
+
+}
+
+.footer h4{
+
+    font-size:22px;
+
+    font-weight:600;
+
+    margin-bottom:20px;
+
+}
+
+.footer ul{
+
+    padding:0;
+
+}
+
+.footer ul li{
+
+    list-style:none;
+
+    margin-bottom:12px;
+
+}
+
+.footer ul li a{
+
+    text-decoration:none;
+
+    color:#666;
+
+    transition:.3s;
+
+}
+
+.footer ul li a:hover{
+
+    color:#ffc107;
+
+    padding-left:6px;
+
+}
+.social-icons{
+
+    display:flex;
+
+    gap:12px;
+
+    margin-top:15px;
+
+}
+
+.social-icons a{
+
+    width:42px;
+
+    height:42px;
+
+    border:1px solid #ddd;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    color:#555;
+
+    text-decoration:none;
+
+    transition:.4s;
+
+}
+
+.social-icons a:hover{
+
+    background:#ffc107;
+
+    color:white;
+
+    transform:translateY(-5px);
+
+}
+.footer ul li i{
+
+    color:#ffc107;
+
+    margin-right:8px;
+
+}
+.footer input{
+
+    height:50px;
+
+    border-radius:30px;
+
+}
+
+.footer button{
+
+    border-radius:30px;
+
+    height:50px;
+
+    font-weight:600;
+
+}
+.footer hr{
+
+    margin:50px 0 25px;
+
+}
+
+.footer-bottom{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+@media(max-width:768px){
+
+.footer{
+
+text-align:center;
+
+}
+
+.social-icons{
+
+justify-content:center;
+
+}
+
+.footer-bottom{
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+}
+/*==========================
+      Back To Top
+===========================*/
+
+#backToTop{
+
+    position: fixed;
+
+    bottom: 30px;
+
+    right: 30px;
+
+    width: 55px;
+
+    height: 55px;
+
+    background: #ffc107;
+
+    color: white;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-decoration: none;
+
+    font-size: 24px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,.3);
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transition: .4s;
+
+    z-index: 999;
+}
+
+#backToTop:hover{
+
+    background: #222;
+
+    transform: translateY(-5px);
+
+}
+/*==============================
+      Packages Hero Section
+===============================*/
+
+.package-hero{
+
+    width:100%;
+    height:60vh;
+
+    background:url("package.jpg") center center/cover no-repeat;
+
+    position:relative;
+
+    display:flex;
+
+    justify-content:center;
+    background-attachment: fixed;
+background-position: center;
+
+    align-items:center;
+
+}
+.package-overlay{
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,.45);
+
+}
+.package-content{
+
+    position:relative;
+
+    z-index:2;
+
+    text-align:center;
+
+    color:white;
+
+}
+.package-content h1{
+
+    font-size:60px;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+.package-content p{
+
+    font-size:18px;
+
+    max-width:650px;
+
+    margin:auto;
+
+    line-height:30px;
+
+    margin-bottom:30px;
+
+}
+.package-content .btn{
+
+    padding:12px 35px;
+
+    border-radius:30px;
+
+    font-weight:600;
+
+}
+@media(max-width:768px){
+
+.package-hero{
+
+height:50vh;
+
+}
+
+.package-content h1{
+
+font-size:40px;
+
+}
+
+.package-content p{
+
+font-size:16px;
+
+padding:0 15px;
+
+}
+
+}
+/*==============================
+      Top Tour Packages
+===============================*/
+
+.packages{
+
+    padding:100px 0;
+
+    background:#f8f9fa;
+
+}
+
+.packages h2{
+
+    font-size:45px;
+
+    font-weight:700;
+
+    color:#222;
+
+}
+
+.packages p{
+
+    color:#666;
+
+    font-size:17px;
+
+}
+.package-card{
+
+    border:none;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+    transition:.4s;
+
+    background:#fff;
+
+}
+.package-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 35px rgba(0,0,0,.2);
+
+}
+.package-card img{
+
+    height:260px;
+
+    object-fit:cover;
+
+    transition:.5s;
+
+}
+.package-card:hover img{
+
+    transform:scale(1.08);
+
+}
+.package-card .card-body{
+
+    padding:25px;
+
+}
+.package-card h4{
+
+    font-size:28px;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+
+}
+.package-card p{
+
+    line-height:28px;
+
+    margin-bottom:20px;
+
+}
+.package-card h5{
+
+    font-size:26px;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+.package-card .btn{
+
+    width:100%;
+
+    padding:12px;
+
+    border-radius:30px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+.package-card .btn:hover{
+
+    transform:scale(1.03);
+
+}
+@media(max-width:768px){
+
+.packages h2{
+
+font-size:35px;
+
+}
+
+.package-card{
+
+margin-bottom:20px;
+
+}
+
+.package-card img{
+
+height:220px;
+
+}
+
+}
+/*==================================
+        Contact Hero Section
+===================================*/
+
+.contact-hero{
+
+    width:100%;
+    height:60vh;
+
+    background:url("contact.jpg") center center/cover no-repeat;
+
+    background-attachment:fixed;
+
+    position:relative;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+.contact-overlay{
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,.45);
+
+}
+.contact-content{
+
+    position:relative;
+
+    z-index:2;
+
+    text-align:center;
+
+    color:#fff;
+
+}
+.contact-content h1{
+
+    font-size:60px;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+.contact-content p{
+
+    max-width:650px;
+
+    margin:auto;
+
+    font-size:18px;
+
+    line-height:30px;
+
+    margin-bottom:30px;
+
+}
+.contact-content .btn{
+
+    padding:12px 35px;
+
+    border-radius:30px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+.contact-content .btn:hover{
+
+    transform:scale(1.05);
+
+}
+@media(max-width:768px){
+
+.contact-hero{
+
+height:50vh;
+
+}
+
+.contact-content h1{
+
+font-size:40px;
+
+}
+
+.contact-content p{
+
+font-size:16px;
+
+padding:0 20px;
+
+}
+
+}
+/*==================================
+        Contact Form
+===================================*/
+
+#contact-form{
+
+    padding:100px 0;
+
+    background:#f8f9fa;
+
+}
+
+/* Heading */
+
+#contact-form h2{
+
+    font-size:45px;
+
+    font-weight:700;
+
+    color:#222;
+
+}
+
+#contact-form p{
+
+    color:#666;
+
+    font-size:17px;
+
+    margin-bottom:40px;
+
+}
+
+/* Form Box */
+
+#contact-form form{
+
+    background:#fff;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.12);
+
+}
+
+/* Input, Select & Textarea */
+
+#contact-form .form-control,
+#contact-form .form-select{
+
+    height:55px;
+
+    border-radius:12px;
+
+    border:1px solid #ddd;
+
+    font-size:16px;
+
+    padding:10px 15px;
+
+    box-shadow:none;
+
+}
+
+/* Textarea */
+
+#contact-form textarea{
+
+    height:140px;
+
+    resize:none;
+
+}
+
+/* Focus Effect */
+
+#contact-form .form-control:focus,
+#contact-form .form-select:focus{
+
+    border-color:#ffc107;
+
+    box-shadow:0 0 8px rgba(255,193,7,.4);
+
+}
+
+/* Submit Button */
+
+#contact-form .btn{
+
+    border-radius:30px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+#contact-form .btn:hover{
+
+    transform:translateY(-3px);
+
+}
+@media(max-width:768px){
+
+#contact-form{
+
+padding:70px 0;
+
+}
+
+#contact-form h2{
+
+font-size:35px;
+
+
+}
+
+#contact-form form{
+
+padding:25px;
+
+}
+
+}
+/*==================================
+      Destination Hero Section
+===================================*/
+
+.destination-hero{
+
+    width:100%;
+    height:60vh;
+
+    background:url("destination.jpg") center center/cover no-repeat;
+
+    background-attachment:fixed;
+
+    position:relative;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.destination-overlay{
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,.45);
+
+}
+
+.destination-content{
+
+    position:relative;
+
+    z-index:2;
+
+    text-align:center;
+
+    color:#fff;
+
+}
+
+.destination-content h1{
+
+    font-size:60px;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+
+.destination-content p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    font-size:18px;
+
+    line-height:30px;
+
+    margin-bottom:30px;
+
+}
+
+.destination-content .btn{
+
+    padding:12px 35px;
+
+    border-radius:30px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.destination-content .btn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+@media(max-width:768px){
+
+.destination-hero{
+
+height:50vh;
+
+}
+
+.destination-content h1{
+
+font-size:40px;
+
+}
+
+.destination-content p{
+
+font-size:16px;
+
+padding:0 20px;
+
+}
+
+}
+/*==================================
+     Popular Destinations Section
+===================================*/
+
+.destinations{
+
+    padding:100px 0;
+
+    background:#f8f9fa;
+
+}
+
+.destinations h2{
+
+    font-size:45px;
+
+    font-weight:700;
+
+    color:#222;
+
+}
+
+.destinations p{
+
+    color:#666;
+
+    font-size:17px;
+
+}
+
+/* Destination Card */
+
+.destination-card{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+    transition:.4s;
+
+}
+
+/* Hover Effect */
+
+.destination-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 18px 35px rgba(0,0,0,.20);
+
+}
+
+/* Card Image */
+
+.destination-card img{
+
+    width:100%;
+
+    height:250px;
+
+    object-fit:cover;
+
+    transition:.5s;
+
+}
+
+/* Image Zoom */
+
+.destination-card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+/* Card Body */
+
+.destination-info{
+
+    padding:25px;
+
+}
+
+/* Country Name */
+
+.destination-info h4{
+
+    font-size:28px;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+
+    color:#222;
+
+}
+
+/* Description */
+
+.destination-info p{
+
+    font-size:16px;
+
+    line-height:28px;
+
+    color:#666;
+
+    margin-bottom:20px;
+
+}
+
+/* Explore Button */
+
+.destination-info .btn{
+
+    width:100%;
+
+    border-radius:30px;
+
+    padding:12px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.destination-info .btn:hover{
+
+    transform:scale(1.03);
+
+}
+@media(max-width:768px){
+
+.destinations{
+
+padding:70px 0;
+
+}
+
+.destinations h2{
+
+font-size:35px;
+
+}
+
+.destination-card{
+
+margin-bottom:20px;
+
+}
+
+.destination-card img{
+
+height:220px;
+
+}
+
+.destination-info{
+
+padding:20px;
+
+}
+
+.destination-info h4{
+
+font-size:24px;
+
+}
+
+}
+/*==================================
+         Travel Tips
+===================================*/
+
+.travel-tips{
+
+    padding:100px 0;
+
+    background:#f8f9fa;
+
+}
+
+.travel-tips h2{
+
+    font-size:45px;
+
+    font-weight:700;
+
+}
+
+.travel-tips p{
+
+    color:#666;
+
+}
+
+.tip-card{
+
+    background:#fff;
+
+    padding:40px 25px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+    transition:.4s;
+
+}
+
+.tip-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.tip-card i{
+
+    font-size:50px;
+
+    color:#ffc107;
+
+    margin-bottom:20px;
+
+}
+
+.tip-card h4{
+
+    font-size:28px;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+
+}
+
+.tip-card p{
+
+    line-height:28px;
+
+}
+@media(max-width:768px){
+
+.travel-tips{
+
+padding:70px 0;
+
+}
+
+.travel-tips h2{
+
+font-size:35px;
+
+}
+
+.tip-card{
+
+margin-bottom:20px;
+
+}
+
+}
+/*==================================
+        Call To Action
+===================================*/
+
+.cta-section{
+
+    padding:100px 0;
+
+    background:url("cta.jpg") center center/cover no-repeat;
+
+    position:relative;
+
+}
+
+.cta-section::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,.55);
+
+}
+
+.cta-content{
+
+    position:relative;
+
+    z-index:2;
+
+    text-align:center;
+
+    color:#fff;
+
+}
+
+.cta-content h2{
+
+    font-size:50px;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+
+.cta-content p{
+
+    max-width:700px;
+
+    margin:0 auto 30px;
+
+    font-size:18px;
+
+    line-height:30px;
+
+}
+
+.cta-content .btn{
+
+    padding:14px 40px;
+
+    border-radius:30px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.cta-content .btn:hover{
+
+    transform:translateY(-4px);
+
+}
+@media(max-width:768px){
+
+.cta-section{
+
+padding:70px 20px;
+
+}
+
+.cta-content h2{
+
+font-size:36px;
+
+}
+
+.cta-content p{
+
+font-size:16px;
+
+}
+
+}

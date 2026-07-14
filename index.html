@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HN Travels</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg custom-navbar">
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-airplane-fill"></i> HN TRAVELS
+            </a>
+
+            <!-- Mobile Toggle Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav" aria-controls="navbarNav"
+                aria-expanded="false" aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <!-- Navigation -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="destination.html">Destination</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="packages.html">Packages</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <!-- ================= HERO SECTION START ================= -->
+
+<section class="hero">
+
+    <!-- Hero Background -->
+    <img src="dubai.jpg" alt="Dubai" id="heroImage" class="hero-image">
+
+    <!-- Overlay -->
+    <div class="overlay"></div>
+
+    <!-- Hero Content -->
+    <div class="hero-content">
+
+        <h1 id="heroTitle">Explore Dubai</h1>
+
+        <p id="heroDescription">
+            Discover luxury shopping, iconic skyscrapers, golden deserts,
+            and unforgettable adventures in the heart of Dubai.
+        </p>
+
+        <a href="contact.html" class="btn btn-warning btn-lg">
+            Book Now
+        </a>
+
+    </div>
+
+    <!-- Thumbnail Slider -->
+    <div class="thumbnail-row">
+
+        <div class="thumb active" data-index="0">
+            <img src="dubai.jpg" alt="Dubai">
+            <h5>Dubai</h5>
+        </div>
+
+        <div class="thumb" data-index="1">
+            <img src="japan.jpg" alt="Japan">
+            <h5>Japan</h5>
+        </div>
+
+        <div class="thumb" data-index="2">
+            <img src="pakistan.jpg" alt="Pakistan">
+            <h5>Pakistan</h5>
+        </div>
+
+        <div class="thumb" data-index="3">
+            <img src="paris.jpg" alt="Paris">
+            <h5>Paris</h5>
+        </div>
+
+        <div class="thumb" data-index="4">
+            <img src="turkey.jpg" alt="Turkey">
+            <h5>Turkey</h5>
+        </div>
+
+        <div class="thumb" data-index="5">
+            <img src="uk.jpg" alt="United Kingdom">
+            <h5>UK</h5>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= HERO SECTION END ================= -->
+
+<!-- ================= About Section ================= -->
+
+<section class="about py-5">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <!-- Left Side Content -->
+
+            <div class="col-lg-6">
+
+                <h5 class="text-warning fw-bold">
+                    ABOUT HN TRAVELS
+                </h5>
+
+                <h2 class="fw-bold mb-4">
+                    Your Journey Begins With Us
+                </h2>
+
+                <p>
+                    At HN Travels, we believe every journey should be filled with unforgettable
+                    memories. We help travelers discover beautiful destinations with comfort,
+                    safety, and affordable travel packages.
+                </p>
+
+                <p>
+                    Whether you're planning a family vacation, a romantic getaway,
+                    or an exciting adventure, our experienced team is here to make
+                    your dream trip a reality.
+                </p>
+
+                <p>
+                    Explore the world with confidence and let us create experiences
+                    you'll remember for a lifetime.
+                </p>
+
+                <a href="#" class="btn btn-warning mt-3">
+                    Learn More
+                </a>
+
+            </div>
+
+            <!-- Right Side Image -->
+
+            <div class="col-lg-6 text-center">
+
+                <img src="airport.jpg" class="img-fluid rounded-4 shadow" alt="Travel">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- Destination Section -->
+<section class="py-5" id="destinations">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Popular Destinations</h2>
+            <p>Explore the world's most amazing travel destinations.</p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Dubai -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card destination-card">
+                    <img src="dubai.jpg" class="card-img-top" alt="Dubai">
+                    <div class="card-body">
+                        <h4 class="card-title">Dubai</h4>
+                        <p class="card-text">
+                            Discover luxury shopping, skyscrapers and desert adventures.
+                        </p>
+                        <a href="#" class="btn btn-warning">Explore</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Japan -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card destination-card">
+                    <img src="japan.jpg" class="card-img-top" alt="Japan">
+                    <div class="card-body">
+                        <h4 class="card-title">Japan</h4>
+                        <p class="card-text">
+                            Experience cherry blossoms, temples and modern cities.
+                        </p>
+                        <a href="#" class="btn btn-warning">Explore</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pakistan -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card destination-card">
+                    <img src="pakistan.jpg" class="card-img-top" alt="Pakistan">
+                    <div class="card-body">
+                        <h4 class="card-title">Pakistan</h4>
+                        <p class="card-text">
+                            Visit the breathtaking mountains and green valleys.
+                        </p>
+                        <a href="#" class="btn btn-warning">Explore</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Paris -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card destination-card">
+                    <img src="paris.jpg" class="card-img-top" alt="Paris">
+                    <div class="card-body">
+                        <h4 class="card-title">Paris</h4>
+                        <p class="card-text">
+                            Explore the Eiffel Tower and romantic city streets.
+                        </p>
+                        <a href="#" class="btn btn-warning">Explore</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Turkey -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card destination-card">
+                    <img src="turkey.jpg" class="card-img-top" alt="Turkey">
+                    <div class="card-body">
+                        <h4 class="card-title">Turkey</h4>
+                        <p class="card-text">
+                            Discover Istanbul, Cappadocia and rich culture.
+                        </p>
+                        <a href="#" class="btn btn-warning">Explore</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- UK -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card destination-card">
+                    <img src="uk.jpg" class="card-img-top" alt="United Kingdom">
+                    <div class="card-body">
+                        <h4 class="card-title">United Kingdom</h4>
+                        <p class="card-text">
+                            Visit London, castles and beautiful countryside.
+                        </p>
+                        <a href="#" class="btn btn-warning">Explore</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= Footer Start ================= -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="row gy-4">
+
+            <!-- Column 1 : Logo & About -->
+            <div class="col-lg-3 col-md-6">
+
+                <h3 class="footer-logo">
+                    <i class="bi bi-airplane-fill"></i> HN TRAVELS
+                </h3>
+
+                <p class="footer-text">
+                    Explore breathtaking destinations around the world with HN Travels.
+                    We make every journey comfortable, memorable, and affordable.
+                </p>
+
+                <div class="social-icons">
+
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+
+                    <a href="#"><i class="bi bi-twitter-x"></i></a>
+
+                    <a href="#"><i class="bi bi-youtube"></i></a>
+
+                </div>
+
+            </div>
+
+            <!-- Column 2 : Services -->
+            <div class="col-lg-2 col-md-6">
+
+                <h4>Services</h4>
+
+                <ul class="list-unstyled">
+
+                    <li><a href="#">Tour Packages</a></li>
+
+                    <li><a href="#">Flight Booking</a></li>
+
+                    <li><a href="#">Hotel Booking</a></li>
+
+                    <li><a href="#">Travel Guide</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Column 3 : Quick Links -->
+            <div class="col-lg-2 col-md-6">
+
+                <h4>Quick Links</h4>
+
+                <ul class="list-unstyled">
+
+                    <li><a href="index.html">Home</a></li>
+
+                    <li><a href="destination.html">Destination</a></li>
+
+                    <li><a href="packages.html">Packages</a></li>
+
+                    <li><a href="contact.html">Contact</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Column 4 : Contact -->
+            <div class="col-lg-2 col-md-6">
+
+                <h4>Contact Us</h4>
+
+                <ul class="list-unstyled">
+
+                    <li><i class="bi bi-geo-alt-fill"></i> Lahore, Pakistan</li>
+
+                    <li><i class="bi bi-telephone-fill"></i> +92 300 1234567</li>
+
+                    <li><i class="bi bi-envelope-fill"></i> info@hntravels.com</li>
+
+                </ul>
+
+            </div>
+
+            <!-- Column 5 : Newsletter -->
+            <div class="col-lg-3 col-md-6">
+
+                <h4>Newsletter</h4>
+
+                <p>Subscribe to receive our latest travel offers.</p>
+
+                <form>
+
+                    <input type="email"
+                           class="form-control mb-3"
+                           placeholder="Enter your email">
+
+                    <button class="btn btn-warning w-100">
+                        Subscribe
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom"></div>
+            <p class="mb-0">
+                © 2026 HN Travels. All Rights Reserved.
+            </p>
+
+            
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- ================= Footer End ================= -->
+<!-- Back To Top Button -->
+
+<a href="#" id="backToTop">
+
+    <i class="bi bi-arrow-up"></i>
+
+</a>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
